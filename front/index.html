@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Cursos Extracurriculares</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🎓 EduTech - Cursos Extracurriculares</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#formulario-section">Registrar Curso</a></li>
+            <li><a href="#listado-section">Ver Oferta Académica</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <h2>Impulsa tu futuro profesional</h2>
+            <p>Descubre nuestra amplia variedad de cursos extracurriculares diseñados para ti.</p>
+        </section>
+
+        <section class="institucional">
+            <h3>Sobre Nuestra Institución</h3>
+            <p>Buscamos brindar a nuestros estudiantes las mejores herramientas extracurriculares para fortalecer su perfil técnico y humano en el mundo actual.</p>
+        </section>
+
+        <section id="formulario-section" class="form-container">
+            <h3>Registrar Nuevo Curso</h3>
+            <form id="cursoForm">
+                <div class="form-group">
+                    <label>Nombre del Curso:</label>
+                    <input type="text" id="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label>Categoría:</label>
+                    <input type="text" id="categoria" required>
+                </div>
+                <div class="form-group">
+                    <label>Duración (Horas):</label>
+                    <input type="number" id="duracion" required>
+                </div>
+                <div class="form-group">
+                    <label>Cupos Disponibles:</label>
+                    <input type="number" id="cuposDisponibles" required>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>¿Está Activo?</label>
+                    <input type="checkbox" id="activo" checked>
+                </div>
+                <button type="submit" class="btn-primary">Guardar Curso</button>
+            </form>
+            <p id="mensaje"></p>
+        </section>
+
+        <section id="listado-section" class="listado-container">
+            <h3>Oferta Académica Disponible</h3>
+            <button id="btnFiltro" class="btn-secundario">Mostrar Solo Activos</button>
+            
+            <div id="cursosContainer" class="flex-container">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Parcial Integrador - Desarrollo Web © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
